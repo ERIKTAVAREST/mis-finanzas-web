@@ -1,0 +1,1 @@
+var e=`https://eriktavarest.github.io/mis-finanzas-web`,t=`MisFinanzas-1.1.2.8-debug.apk`,n=`1.1.2.8`,r=()=>t,i=()=>{let e=`/mis-finanzas-web/`;return`${e.endsWith(`/`)?e:`${e}/`}apk/${t}`};export{r as i,e as n,i as r,n as t};

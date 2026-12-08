@@ -1,0 +1,1 @@
+(function(){System.register([],function(e,t){var n;return{setters:[],execute:function(){e(`n`,`https://eriktavarest.github.io/mis-finanzas-web`),n=`MisFinanzas-1.1.2.8-debug.apk`,e(`t`,`1.1.2.8`),e(`i`,()=>n),e(`r`,()=>{let e=`/mis-finanzas-web/`;return`${e.endsWith(`/`)?e:`${e}/`}apk/${n}`})}}})})();
